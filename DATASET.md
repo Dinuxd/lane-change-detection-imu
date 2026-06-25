@@ -2,7 +2,17 @@
 
 ## Source Data
 
-The model was trained from locally collected IMU CSV recordings in `raw data/lanechange_all.csv`.
+The model was trained from the dataset created/collected by Dinupa Devinda for the final year project "Vehicular Black Box: Vehicle Violation Detector".
+
+Public dataset record:
+
+- Title: BYD Vehicle BMI160 IMU Dataset for Harsh Braking and Lane Change Events on Sri Lankan Urban Roads
+- Zenodo: https://zenodo.org/records/20807506
+- DOI: https://doi.org/10.5281/zenodo.20807506
+- Version: 1.0.0
+- License: CC BY 4.0
+
+The local training file used by the notebook was `raw data/lanechange_all.csv`.
 
 Each row contains vehicle motion sensor readings:
 
@@ -13,6 +23,15 @@ gyro_x, gyro_y, gyro_z
 event_class
 source_file
 ```
+
+Collection setup from the public dataset record:
+
+- Vehicle: BYD Atto
+- Sensor: BMI160 6-axis accelerometer and gyroscope
+- Edge device: Raspberry Pi 4B over I2C
+- Road context: Sri Lankan urban roads
+- Mounting: sensor board mounted flat inside the vehicle
+- Axis mapping: `+X` forward, `+Y` vehicle left, `+Z` up/gravity axis
 
 `event_class` uses left/right lane-change labels in the raw data, but the final model merges both directions into one binary target:
 

@@ -15,6 +15,11 @@ This model should be treated as an alerting signal, not a final safety product.
 - Target: binary abrupt lane-change event, where `abs(event_class) > 0`
 - Threshold: `0.011565`, selected for F2 on internal validation
 
+Training data comes from Dinupa Devinda's public BYD/BMI160 IMU driving-events dataset:
+
+- Zenodo record: https://zenodo.org/records/20807506
+- DOI: https://doi.org/10.5281/zenodo.20807506
+
 ## Features
 
 The model uses accelerometer and gyroscope channels plus derived features:

@@ -17,7 +17,12 @@ The final selected model is an XGBoost classifier trained on summary features ex
 - `DATASET.md` - dataset notes and limitations.
 - `MODEL_CARD.md` - intended use, metrics, and risk notes.
 
-Raw full CSV datasets are not included.
+The full dataset was created/collected by Dinupa Devinda for the Vehicular Black Box FYP and is published separately:
+
+- Zenodo: [BYD Vehicle BMI160 IMU Dataset for Harsh Braking and Lane Change Events on Sri Lankan Urban Roads](https://zenodo.org/records/20807506)
+- DOI: [10.5281/zenodo.20807506](https://doi.org/10.5281/zenodo.20807506)
+
+Raw full CSV datasets are not duplicated in this repository.
 
 ## Method Summary
 
