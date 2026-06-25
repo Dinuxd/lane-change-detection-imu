@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# ML data and generated artifacts
+data/
+dataset/
+datasets/
+raw/
+processed/
+outputs/
+output/
+runs/
+logs/
+reports/figures/*.png
+reports/figures/*.jpg
+reports/figures/*.jpeg
+checkpoints/
+weights/
+artifacts/
+
+# Trained model and binary artifacts
+*.pt
+*.pth
+*.onnx
+*.tflite
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.npy
+*.npz
+
+# Keep final portfolio artifacts
+!models/best_lane_change_detector.joblib
+!reports/figures/*.png
+
+# Large media datasets
+*.wav
+*.mp3
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar
+*.gz
+
+# OS and IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

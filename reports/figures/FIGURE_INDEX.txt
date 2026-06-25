@@ -1,0 +1,17 @@
+Lane change detector generated figures
+
+01_final_confusion_matrix.png
+02_final_validation_metrics.png
+03_cross_validation_model_comparison.png
+04_false_alarm_clusters_per_minute.png
+05_dataset_class_distribution.png
+06_collected_runs_summary.png
+07_event_segments_by_run_and_side.png
+08_event_duration_distribution.png
+09_training_window_distribution.png
+10_final_pr_and_roc_curves.png
+11_threshold_sweep_precision_recall_f2.png
+12_xgboost_top_summary_features.png
+13_xgboost_channel_importance.png
+14_filtering_sanity_example.png
+15_pipeline_architecture_overview.png
