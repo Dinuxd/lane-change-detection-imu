@@ -9,6 +9,7 @@ Public dataset record:
 - Title: BYD Vehicle BMI160 IMU Dataset for Harsh Braking and Lane Change Events on Sri Lankan Urban Roads
 - Zenodo: https://zenodo.org/records/20807506
 - DOI: https://doi.org/10.5281/zenodo.20807506
+- Kaggle mirror: https://www.kaggle.com/datasets/dinupadevinda/byd-atto-bmi160-imu-driving-events
 - Version: 1.0.0
 - License: CC BY 4.0
 

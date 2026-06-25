@@ -19,6 +19,7 @@ Training data comes from Dinupa Devinda's public BYD/BMI160 IMU driving-events d
 
 - Zenodo record: https://zenodo.org/records/20807506
 - DOI: https://doi.org/10.5281/zenodo.20807506
+- Kaggle mirror: https://www.kaggle.com/datasets/dinupadevinda/byd-atto-bmi160-imu-driving-events
 
 ## Features
 

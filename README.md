@@ -21,6 +21,7 @@ The full dataset was created/collected by Dinupa Devinda for the Vehicular Black
 
 - Zenodo: [BYD Vehicle BMI160 IMU Dataset for Harsh Braking and Lane Change Events on Sri Lankan Urban Roads](https://zenodo.org/records/20807506)
 - DOI: [10.5281/zenodo.20807506](https://doi.org/10.5281/zenodo.20807506)
+- Kaggle mirror: [BYD Atto BMI160 IMU Driving Events](https://www.kaggle.com/datasets/dinupadevinda/byd-atto-bmi160-imu-driving-events)
 
 Raw full CSV datasets are not duplicated in this repository.
 
